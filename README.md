@@ -11,33 +11,6 @@ Analyzes GitHub issues to identify user pain clusters, severity trends, and acti
 
 ## Usage
 ```bash
-cd ~/claude-code-pain-analyzer
-
-# Clean up
-mv pain_report_20260107_0943.md sample_report.md
-rm pain_report_*.md 2>/dev/null
-
-# Create .gitignore
-echo "pain_report_*.md
-.claude/
-__pycache__/
-*.pyc" > .gitignore
-
-# Create README
-cat > README.md << 'EOF'
-# Claude Code GitHub Issue Clustering
-
-Analyzes GitHub issues to identify user pain clusters, severity trends, and actionable recommendations for product teams.
-
-## What it does
-
-- **Clusters issues by root cause** - Groups related issues even if they have different titles
-- **Calculates severity scores** - Based on issue count, comment velocity, critical keywords, and escalation patterns
-- **Detects trends** - Compares recent vs previous week to identify problems getting worse
-- **Generates recommendations** - Prioritized actions with team ownership
-
-## Usage
-```bash
 python pain_analyzer.py
 ```
 
